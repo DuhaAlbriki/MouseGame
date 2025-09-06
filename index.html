@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shifting Sands</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="ui-container">
+        <h1 id="phase-name">The Shifting Sands</h1>
+        <h1 id="score">Score: 0</h1>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+    <div id="cursor"></div>
+
+    <div id="game-messages">
+        <h2>Welcome to The Shifting Sands!</h2>
+        <h3>How to Play:</h3>
+        <p>Your mouse movements are the key. Each phase uses your mouse to control a different action. The game will change every few seconds, so you'll need to adapt quickly!</p>
+        <ul>
+            <li><b>Dodge the Debris:</b> Move your mouse to steer a dot away from falling objects.</li>
+            <li><b>Uncover the Image:</b> Drag your mouse to "paint" the canvas and reveal a hidden picture.</li>
+            <li><b>Navigate the Asteroids:</b> Steer your spaceship through an asteroid field.</li>
+            <li><b>Balance the Tower:</b> Move the platform left and right to keep the block from falling off.</li>
+            <li><b>The Endless Maze:</b> Guide the dot through the walls of the maze.</li>
+        </ul>
+        <p>Look out for hidden bonuses! For example, moving extremely fast or staying completely still may trigger a surprise.</p>
+        <button id="start-button">Start Game</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
